@@ -16,4 +16,14 @@ pub enum StakingError {
     FreezePeriodNotElapsed,
     #[msg("Overflow")]
     Overflow,
+    #[msg("Underflow")]
+    Underflow,
+    #[msg("No rewards accumulated to claim yet")]
+    NoRewardsToClaim,
+    #[msg("Invalid collection total_staked attribute")]
+    InvalidCollectionStats,
+    #[msg("Transfers are restricted outside allowed UTC hours (9AM - 5PM UTC)")]
+    TransferOutsideAllowedHours,
+    #[msg("Insufficient vault balance for crank reward")]
+    InsufficientVaultBalance,
 }
